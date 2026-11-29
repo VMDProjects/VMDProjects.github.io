@@ -2354,3 +2354,18 @@
 [2026-11-28 10:00:21] ============================================================
 [2026-11-28 10:00:21] Generation complete: 3 new articles created
 [2026-11-28 10:00:21] ============================================================
+[2026-11-29 10:02:59] ============================================================
+[2026-11-29 10:02:59] Starting content generation process
+[2026-11-29 10:02:59] ============================================================
+[2026-11-29 10:02:59] ✓ Configuration loaded
+[2026-11-29 10:02:59] ✓ Found 466 previously generated articles
+[2026-11-29 10:02:59] ✓ Topic pool contains 13065 unique topics
+[2026-11-29 10:02:59] ✓ Generated: Is Polkadot Overhyped? A Balanced Look
+[2026-11-29 10:02:59]   └─ Saved to: articles/is-polkadot-overhyped-a-balanced-look.html
+[2026-11-29 10:02:59] ✓ Generated: NFTs (Non-Fungible Tokens) and the Future of Payments
+[2026-11-29 10:02:59]   └─ Saved to: articles/nfts-non-fungible-tokens-and-the-future-of-payments.html
+[2026-11-29 10:02:59] ✓ Generated: MakerDAO and Financial Inclusion
+[2026-11-29 10:02:59]   └─ Saved to: articles/makerdao-and-financial-inclusion.html
+[2026-11-29 10:02:59] ============================================================
+[2026-11-29 10:02:59] Generation complete: 3 new articles created
+[2026-11-29 10:02:59] ============================================================
