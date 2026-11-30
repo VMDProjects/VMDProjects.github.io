@@ -2369,3 +2369,18 @@
 [2026-11-29 10:02:59] ============================================================
 [2026-11-29 10:02:59] Generation complete: 3 new articles created
 [2026-11-29 10:02:59] ============================================================
+[2026-11-30 11:19:58] ============================================================
+[2026-11-30 11:19:58] Starting content generation process
+[2026-11-30 11:19:58] ============================================================
+[2026-11-30 11:19:58] ✓ Configuration loaded
+[2026-11-30 11:19:58] ✓ Found 469 previously generated articles
+[2026-11-30 11:19:58] ✓ Topic pool contains 13065 unique topics
+[2026-11-30 11:19:58] ✓ Generated: A Beginner's Roadmap to Trezor Hardware Wallets
+[2026-11-30 11:19:58]   └─ Saved to: articles/a-beginner-s-roadmap-to-trezor-hardware-wallets.html
+[2026-11-30 11:19:58] ✓ Generated: Frequently Asked Questions About Merchant Crypto Adoption
+[2026-11-30 11:19:58]   └─ Saved to: articles/frequently-asked-questions-about-merchant-crypto-adoption.html
+[2026-11-30 11:19:58] ✓ Generated: How Institutions Are Adopting Toncoin
+[2026-11-30 11:19:58]   └─ Saved to: articles/how-institutions-are-adopting-toncoin.html
+[2026-11-30 11:19:58] ============================================================
+[2026-11-30 11:19:58] Generation complete: 3 new articles created
+[2026-11-30 11:19:58] ============================================================
