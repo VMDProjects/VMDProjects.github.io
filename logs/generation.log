@@ -2399,3 +2399,18 @@
 [2026-12-01 18:56:38] ============================================================
 [2026-12-01 18:56:38] Generation complete: 3 new articles created
 [2026-12-01 18:56:38] ============================================================
+[2026-12-03 00:08:46] ============================================================
+[2026-12-03 00:08:46] Starting content generation process
+[2026-12-03 00:08:46] ============================================================
+[2026-12-03 00:08:46] ✓ Configuration loaded
+[2026-12-03 00:08:46] ✓ Found 475 previously generated articles
+[2026-12-03 00:08:46] ✓ Topic pool contains 13065 unique topics
+[2026-12-03 00:08:46] ✓ Generated: The Biggest Misconceptions About ZK-Rollups
+[2026-12-03 00:08:46]   └─ Saved to: articles/the-biggest-misconceptions-about-zk-rollups.html
+[2026-12-03 00:08:46] ✓ Generated: NFT Royalties Myths Debunked
+[2026-12-03 00:08:46]   └─ Saved to: articles/nft-royalties-myths-debunked.html
+[2026-12-03 00:08:46] ✓ Generated: Frequently Asked Questions About Mining Pools
+[2026-12-03 00:08:46]   └─ Saved to: articles/frequently-asked-questions-about-mining-pools.html
+[2026-12-03 00:08:46] ============================================================
+[2026-12-03 00:08:46] Generation complete: 3 new articles created
+[2026-12-03 00:08:46] ============================================================
