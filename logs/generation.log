@@ -2459,3 +2459,18 @@
 [2026-12-06 10:06:31] ============================================================
 [2026-12-06 10:06:31] Generation complete: 3 new articles created
 [2026-12-06 10:06:31] ============================================================
+[2026-12-07 11:13:24] ============================================================
+[2026-12-07 11:13:24] Starting content generation process
+[2026-12-07 11:13:24] ============================================================
+[2026-12-07 11:13:24] ✓ Configuration loaded
+[2026-12-07 11:13:24] ✓ Found 487 previously generated articles
+[2026-12-07 11:13:24] ✓ Topic pool contains 13065 unique topics
+[2026-12-07 11:13:24] ✓ Generated: HODLing Risks: What Nobody Tells You
+[2026-12-07 11:13:24]   └─ Saved to: articles/hodling-risks-what-nobody-tells-you.html
+[2026-12-07 11:13:24] ✓ Generated: Mining Pools Explained Through Real Examples
+[2026-12-07 11:13:24]   └─ Saved to: articles/mining-pools-explained-through-real-examples.html
+[2026-12-07 11:13:24] ✓ Generated: The Ultimate zkSync Resource Guide
+[2026-12-07 11:13:24]   └─ Saved to: articles/the-ultimate-zksync-resource-guide.html
+[2026-12-07 11:13:24] ============================================================
+[2026-12-07 11:13:24] Generation complete: 3 new articles created
+[2026-12-07 11:13:24] ============================================================
