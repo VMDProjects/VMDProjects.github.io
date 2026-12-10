@@ -2504,3 +2504,18 @@
 [2026-12-09 14:32:15] ============================================================
 [2026-12-09 14:32:15] Generation complete: 3 new articles created
 [2026-12-09 14:32:15] ============================================================
+[2026-12-10 16:38:11] ============================================================
+[2026-12-10 16:38:11] Starting content generation process
+[2026-12-10 16:38:11] ============================================================
+[2026-12-10 16:38:11] ✓ Configuration loaded
+[2026-12-10 16:38:11] ✓ Found 496 previously generated articles
+[2026-12-10 16:38:11] ✓ Topic pool contains 13065 unique topics
+[2026-12-10 16:38:11] ✓ Generated: Ethereum ETFs Terminology Every Beginner Should Know
+[2026-12-10 16:38:11]   └─ Saved to: articles/ethereum-etfs-terminology-every-beginner-should-know.html
+[2026-12-10 16:38:11] ✓ Generated: Lending Protocols Explained in Plain English
+[2026-12-10 16:38:11]   └─ Saved to: articles/lending-protocols-explained-in-plain-english.html
+[2026-12-10 16:38:11] ✓ Generated: 5 Reasons to Pay Attention to DeFi Insurance
+[2026-12-10 16:38:11]   └─ Saved to: articles/5-reasons-to-pay-attention-to-defi-insurance.html
+[2026-12-10 16:38:11] ============================================================
+[2026-12-10 16:38:11] Generation complete: 3 new articles created
+[2026-12-10 16:38:11] ============================================================
