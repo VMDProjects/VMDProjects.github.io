@@ -2744,3 +2744,18 @@
 [2026-12-25 08:47:58] ============================================================
 [2026-12-25 08:47:58] Generation complete: 3 new articles created
 [2026-12-25 08:47:58] ============================================================
+[2026-12-26 08:25:24] ============================================================
+[2026-12-26 08:25:24] Starting content generation process
+[2026-12-26 08:25:24] ============================================================
+[2026-12-26 08:25:24] ✓ Configuration loaded
+[2026-12-26 08:25:24] ✓ Found 544 previously generated articles
+[2026-12-26 08:25:25] ✓ Topic pool contains 13065 unique topics
+[2026-12-26 08:25:25] ✓ Generated: DAI for Small Businesses: A Practical Guide
+[2026-12-26 08:25:25]   └─ Saved to: articles/dai-for-small-businesses-a-practical-guide.html
+[2026-12-26 08:25:25] ✓ Generated: How to Research Crypto Staking Like a Pro
+[2026-12-26 08:25:25]   └─ Saved to: articles/how-to-research-crypto-staking-like-a-pro.html
+[2026-12-26 08:25:25] ✓ Generated: Is zkSync a Good Investment in 2025?
+[2026-12-26 08:25:25]   └─ Saved to: articles/is-zksync-a-good-investment-in-2025.html
+[2026-12-26 08:25:25] ============================================================
+[2026-12-26 08:25:25] Generation complete: 3 new articles created
+[2026-12-26 08:25:25] ============================================================
