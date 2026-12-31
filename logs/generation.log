@@ -2819,3 +2819,18 @@
 [2026-12-30 09:08:18] ============================================================
 [2026-12-30 09:08:18] Generation complete: 3 new articles created
 [2026-12-30 09:08:18] ============================================================
+[2026-12-31 09:07:49] ============================================================
+[2026-12-31 09:07:49] Starting content generation process
+[2026-12-31 09:07:49] ============================================================
+[2026-12-31 09:07:49] ✓ Configuration loaded
+[2026-12-31 09:07:49] ✓ Found 559 previously generated articles
+[2026-12-31 09:07:49] ✓ Topic pool contains 13065 unique topics
+[2026-12-31 09:07:49] ✓ Generated: The Pros and Cons of Hardware Wallets
+[2026-12-31 09:07:49]   └─ Saved to: articles/the-pros-and-cons-of-hardware-wallets.html
+[2026-12-31 09:07:49] ✓ Generated: Crypto Exchange Comparison Security Best Practices
+[2026-12-31 09:07:49]   └─ Saved to: articles/crypto-exchange-comparison-security-best-practices.html
+[2026-12-31 09:07:49] ✓ Generated: Frequently Asked Questions About DeFi Aggregators
+[2026-12-31 09:07:49]   └─ Saved to: articles/frequently-asked-questions-about-defi-aggregators.html
+[2026-12-31 09:07:49] ============================================================
+[2026-12-31 09:07:49] Generation complete: 3 new articles created
+[2026-12-31 09:07:49] ============================================================
